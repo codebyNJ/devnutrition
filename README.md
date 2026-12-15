@@ -144,3 +144,7 @@ npm run check:export   # Download produces a 1080px-wide PNG
   when Share is tapped — iOS only honours `share()` from inside the tap.
 - `components/primitives/**` and `app/beautifui/foundation.css` are vendored from the
   registry and are excluded from linting; they are owned upstream.
+
+## Write-up
+
+[My GitHub "Nutrition Label" App Gave Open-Source Maintainers an F. Here's the Fix](https://medium.com/@nijeesh10th/my-github-nutrition-label-app-gave-open-source-maintainers-an-f-heres-the-fix-b03bcbc5b586)
